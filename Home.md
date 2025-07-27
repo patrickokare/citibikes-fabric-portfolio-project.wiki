@@ -1,14 +1,14 @@
 # CitiBike NYC Fabric Lakehouse Project
 
-Welcome to the **CitiBike NYC Fabric Lakehouse** project, where I demonstrate a full pipeline using Microsoft Fabric, PySpark, and Delta Lake to ingest, cleanse, transform, and model ride data with **dimensional modeling**.
+Welcome to the **CitiBike NYC Fabric Lakehouse** project, where I demonstrate a full pipeline using Microsoft Fabric, PySpark, and Delta Lake to ingest, cleanse, transform, and model ride data with **dimensional modelling**.
 
-Explore the navigation on the left to dive into architecture, code, and project design insights.
+Explore the navigation to dive into architecture, code, and project design insights.
 
 - Overview
 - Architecture
 - Ingestion
 - Transformation & DQ
-- Modeling (DimFact)
+- Modelling (DimFact)
 - Future Plans
 
 # Overview

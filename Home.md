@@ -99,10 +99,10 @@ WHEN NOT MATCHED THEN
 
 ## Dimensional Model (dimfact)
 
-```markdown
-# Dimensional Modeling (Gold Layer)
 
-Star schema includes:
+# Dimensional Modelling (Gold Layer)
+
+A star schema includes:
 
 - **FactTrips**: fact table at ride-level
 - **DimDate**: date dimension generated using calendar logic

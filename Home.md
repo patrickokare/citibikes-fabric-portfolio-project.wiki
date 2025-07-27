@@ -28,7 +28,7 @@ Key features include:
 
 # Architecture Design
 
-See the full system design diagram here: **[Architecture Diagram]** (add link to PNG)
+See the full system design diagram here on the Docs folder
 
 ### Layers & Flow
 
@@ -63,7 +63,7 @@ See the full system design diagram here: **[Architecture Diagram]** (add link to
   - `SourceSystem`
   - `IngestionDate`
   - `HASH_ID` (SHA‑256)
-- Filters already-processed files based on filename list.
+- Filters already-processed files based on the filename list.
 - Appends new records to **bronze raw delta table**.
 
 # Transformation & Clean-up (Before Silver)
@@ -130,8 +130,7 @@ Future enhancements planned include:
 
 # About
 
-**Author**: Patrick okare 
-**GitHub**:  
+**Author**: Patrick Okare  
 **LinkedIn**: https://www.linkedin.com/in/patrickokare/
 **Blog**: [[Medium / Data Engineering Stories]  ](https://medium.com/@karetech)
 
